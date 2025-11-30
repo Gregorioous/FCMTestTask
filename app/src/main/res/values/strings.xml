@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FCMTestTask</string>
+    <string name="token_copied">Токен скопирован в буфер обмена</string>
+</resources>

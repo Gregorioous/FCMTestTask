@@ -1,0 +1,40 @@
+# Built files
+*.apk
+*.aar
+*.ap_
+*.aab
+*.jar
+*.keystore
+*.jks
+
+# Android Studio
+.idea/
+*.iml
+.navigation/
+.cache/
+.localization/
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+
+# Local configuration
+local.properties
+*.orig
+*.swp
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# macOS
+.DS_Store
+
+# C++/NDK
+.externalNativeBuild/
+.cxx/
+
+# Captures
+captures/

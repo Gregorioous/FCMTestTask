@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "871248262229",
+    "project_id": "testtask-4d10a",
+    "storage_bucket": "testtask-4d10a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871248262229:android:c804a2892cf290620a10dc",
+        "android_client_info": {
+          "package_name": "com.kiticat.fcmtesttask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8qtVIx4ihO_QggpoGk2eqiBJ0YDDaVZ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
